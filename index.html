@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Crypto grants worldwide</title>
-<meta name="claude:search" content="A guide to crypto and blockchain startup funding worldwide as of December 2026: ecosystem grants from layer-1 and layer-2 foundations, retroactive public-goods funding, accelerators, hackathons and government programs by region. Each program shows typical amounts, how it works and whether it is confirmed active, unclear or paused. A searchable reference report with a funding-ladder graphic, also known as a web3 grants directory or blockchain funding map.">
+<meta name="claude:search" content="A guide to crypto and blockchain startup funding worldwide as of December 2026: ecosystem grants from layer-1 and layer-2 foundations, retroactive public-goods funding, accelerators, hackathons and government programs by region. Each program shows typical amounts, how it works, its next round, an apply link and whether it is confirmed active, unclear or paused. A closing-soon strip counts down dated deadlines. A searchable reference report with a funding-ladder graphic, also known as a web3 grants directory or blockchain funding map.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -44,7 +44,7 @@ a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
 .alert p{margin:0;font-size:15px}
 nav.sec{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 nav.sec .scroll{display:flex;gap:6px;padding:10px max(5vw,16px);max-width:1340px;margin:0 auto;white-space:nowrap}
-nav.sec a{padding:10px 12px;border-radius:999px;text-decoration:none;font-size:14px;font-weight:600}
+nav.sec a{flex:none;padding:10px 12px;border-radius:999px;text-decoration:none;font-size:14px;font-weight:600}
 nav.sec a:hover,nav.sec a:focus-visible{background:var(--soft)}
 @media(max-width:900px){nav.sec{position:static}}
 .tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:4px 0 8px}
@@ -72,6 +72,18 @@ ol.tips li::before{content:counter(t);font-weight:800;font-size:28px;display:blo
 .src li{font-size:14px}
 .empty{color:var(--slate);font-size:14px;display:none}
 footer{font-size:13px;color:var(--slate)}
+a.go{display:inline-flex;align-items:center;min-height:32px;margin-top:6px;margin-right:6px;padding:4px 12px;border-radius:999px;background:var(--y);color:var(--yink);font-size:13px;font-weight:700;text-decoration:none;white-space:nowrap}
+a.go::after{content:" →";margin-left:4px}
+td:first-child a.go{display:flex;width:max-content}
+.loading{color:var(--slate);font-weight:400}
+.soon{background:var(--soft)}
+ol.dl{list-style:none;padding:0;margin:12px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px}
+ol.dl li{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:14px;background:var(--bg);border-radius:10px;padding:16px;margin:0}
+ol.dl li.none{display:block;color:var(--slate)}
+ol.dl .when strong{display:block;font-size:28px;line-height:1;font-weight:800}
+ol.dl .when span{font-size:13px;color:var(--slate)}
+ol.dl p{margin:6px 0 0;font-size:14px;color:var(--slate)}
+.links{margin:4px 0 0}
 @media(max-width:600px){.kpis{grid-template-columns:minmax(0,1fr)}.rung{grid-template-columns:minmax(0,1fr);gap:4px}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;white-space:normal;color:var(--slate);font-weight:600}.stack td:empty{display:none}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
@@ -102,6 +114,14 @@ footer{font-size:13px;color:var(--slate)}
  </div>
 </header>
 
+<section id="soon" class="band soon" style="border-top:0">
+ <div class="wrap">
+  <h2>Closing soon</h2>
+  <p class="legend">Dated deadlines in the next 120 days, counted from today. Data last checked <span id="updated">18 Dec 2026</span>. <span id="soon-roll"></span></p>
+  <ol class="dl" id="soon-list"><li class="none loading">Loading deadlines…</li></ol>
+ </div>
+</section>
+
 <div class="band alert">
  <div class="wrap">
   <h2>Before you apply</h2>
@@ -112,7 +132,7 @@ footer{font-size:13px;color:var(--slate)}
 </div>
 
 <nav class="sec" aria-label="Sections"><div class="scroll">
- <a href="#chains">Ecosystem grants</a><a href="#retro">Retro funding</a><a href="#accel">Accelerators</a><a href="#hack">Hackathons</a><a href="#gov">Governments</a><a href="#credits">Service credits</a><a href="#track">Where to track</a><a href="#tips">Tips</a><a href="#sources">Sources</a>
+ <a href="#soon">Closing soon</a><a href="#chains">Ecosystem grants</a><a href="#retro">Retro funding</a><a href="#accel">Accelerators</a><a href="#hack">Hackathons</a><a href="#gov">Governments</a><a href="#credits">Service credits</a><a href="#track">Where to track</a><a href="#tips">Tips</a><a href="#sources">Sources</a>
 </div></nav>
 
 <div class="band" style="padding-block:20px 0">
@@ -135,7 +155,7 @@ footer{font-size:13px;color:var(--slate)}
  <div class="wrap">
   <h2>Layer-1 and layer-2 foundations are the largest source of money you don't repay</h2>
   <p>Paid by chain foundations and DAOs to grow their ecosystems. Usually milestone-based and paid in the native token.</p>
-  <div class="scroll"><table class="stack" id="t-chains"><thead><tr><th>Ecosystem</th><th>Program(s)</th><th>Typical size</th><th>Focus and how it works</th><th>Status</th></tr></thead><tbody></tbody></table></div>
+  <div class="scroll"><table class="stack" id="t-chains"><thead><tr><th>Ecosystem</th><th>Program(s)</th><th>Typical size</th><th>Focus and how it works</th><th>Next round</th><th>Status</th></tr></thead><tbody><tr><td colspan="6" class="loading">Loading programs…</td></tr></tbody></table></div>
   <p class="empty">No matching programs in this section.</p>
  </div>
 </section>
@@ -143,7 +163,7 @@ footer{font-size:13px;color:var(--slate)}
 <section id="retro" class="band alt">
  <div class="wrap">
   <h2>Retroactive funding pays after you prove impact</h2>
-  <div class="scroll"><table class="stack" id="t-retro"><thead><tr><th>Program</th><th>How it works</th><th>Notes</th><th>Status</th></tr></thead><tbody></tbody></table></div>
+  <div class="scroll"><table class="stack" id="t-retro"><thead><tr><th>Program</th><th>How it works</th><th>Notes</th><th>Status</th></tr></thead><tbody><tr><td colspan="4" class="loading">Loading programs…</td></tr></tbody></table></div>
   <p class="empty">No matching programs in this section.</p>
  </div>
 </section>
@@ -152,7 +172,7 @@ footer{font-size:13px;color:var(--slate)}
  <div class="wrap">
   <h2>Accelerators trade cash for equity or tokens, and fewer of them are still taking cohorts</h2>
   <p>Terms below are as reported. Sources disagree on several, so confirm them in your offer letter.</p>
-  <div class="scroll"><table class="stack" id="t-accel"><thead><tr><th>Program</th><th>Investment and terms</th><th>Format</th><th>Status</th></tr></thead><tbody></tbody></table></div>
+  <div class="scroll"><table class="stack" id="t-accel"><thead><tr><th>Program</th><th>Investment and terms</th><th>Format</th><th>Next intake</th><th>Status</th></tr></thead><tbody><tr><td colspan="5" class="loading">Loading programs…</td></tr></tbody></table></div>
   <p class="empty">No matching programs in this section.</p>
  </div>
 </section>
@@ -160,7 +180,7 @@ footer{font-size:13px;color:var(--slate)}
 <section id="hack" class="band alt">
  <div class="wrap">
   <h2>Hackathons are the cheapest way into grants and accelerators</h2>
-  <div class="scroll"><table class="stack" id="t-hack"><thead><tr><th>Organizer</th><th>Typical prizes</th><th>Notes</th></tr></thead><tbody></tbody></table></div>
+  <div class="scroll"><table class="stack" id="t-hack"><thead><tr><th>Organizer</th><th>Typical prizes</th><th>Notes</th></tr></thead><tbody><tr><td colspan="3" class="loading">Loading programs…</td></tr></tbody></table></div>
   <p class="empty">No matching programs in this section.</p>
  </div>
 </section>
@@ -227,130 +247,47 @@ footer{font-size:13px;color:var(--slate)}
 
 <script>
 {
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const L={c:'Confirmed',u:'Unclear',p:'Paused'};
-const pill=s=>s.split('/').map(k=>`<span class="st ${k}">${L[k]}</span>`).join(' ');
+const pill=s=>String(s).split('/').map(k=>L[k]?`<span class="st ${esc(k)}">${L[k]}</span>`:'').join(' ');
+const safeUrl=u=>/^https:\/\//.test(u||'')?u:'';
+const name=r=>{const u=safeUrl(r.apply);return `<td>${esc(r.name)}${u?`<a class="go" href="${esc(u)}">Apply / details</a>`:''}</td>`};
+const td=v=>`<td>${esc(v)}</td>`;
+const tr=(r,cells,st)=>`<tr data-s="${esc(st||'')}">${name(r)}${cells.map(td).join('')}${st!==undefined?`<td>${pill(st)}</td>`:''}</tr>`;
+const fill=(id,html)=>{document.querySelector(`#${id} tbody`).innerHTML=html};
+const today=()=>{const d=new Date();d.setHours(0,0,0,0);return d};
+const parseDay=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const fmt=d=>d.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});
+const WINDOW=120;
 
-const chains=[
-['Ethereum','Ecosystem Support Program (ESP), Ethereum Foundation','$5k–$500k+','Open grants paused Aug 2025. Since Nov 2025, funding goes through a Wishlist (EF-defined needs) and RFPs. Q1 2026 allocations were about $9.86M, focused on cryptography, zero-knowledge proofs, security and core infrastructure. Also Academic Grants Rounds and Protocol Guild.','p/c'],
-['Solana','Solana Foundation grants; Colosseum hackathons and accelerator; Superteam micro-grants','Grants about $5k–$250k; Colosseum about $250k pre-seed','Public goods, DePIN, payments, infrastructure. Colosseum Frontier Hackathon ran 6 Apr–11 May 2026, and top teams feed the accelerator. Superteam Earn and Instagrants for regional builders.','c'],
-['Polygon','Community Grants Program; AggLayer Breakout Program','Varies (multi-million POL pool)','AggLayer-connected chains, payments, real-world assets. Breakout Program launched Apr 2025.','c/u'],
-['Arbitrum','Arbitrum Foundation: Trailblazer AI grants, Trailblazer 2.0, audit subsidy, gas sponsorship. Arbitrum D.A.O. Grant Program','$10k–$100k+','The DAO program closed submissions after more than 1,200 applications. Foundation tracks (AI agents, audits, infrastructure credits) continue.','p/c'],
-['Optimism / Superchain','Grants Council (Mission grants); Retro Funding','$10k–$500k+ in OP','Grants Council is in Season 9 (Cycle 50) and described as highly selective. Retro Funding rewards onchain builders and developer tooling after impact.','c'],
-['Base (Coinbase)','Base Builder Grants; Builder Rewards; Base Batches','Builder grants about 1–5 ETH; Base Batches reportedly $100k SAFE','Small retroactive grants for shipped apps. Base Batches: 8 weeks virtual, NYC Demo Day; Batch 004 reportedly ran Aug–Nov 2026 (single source).','c/u'],
-['Avalanche','Retro9000 ($40M); Codebase accelerator; Avalanche Foundation grants','Example: $160k across 6 projects (Feb 2026 cohort)','Retroactive grants for Avalanche L1s and tooling, plus a monthly C-Chain round measured by AVAX burned (Round 4 began 1 Jun 2026). Codebase is a cohort-based incubator.','c'],
-['Sui','Sui Foundation grants (developer, RFP, academic)','$10k–$100k+ (about $50M new grants announced Feb 2026)','DeFi, gaming, Move tooling, AI. Has RFP tracks.','c'],
-['Aptos','Aptos Foundation grants; $50M Markets and Machines Commitment (May 2026)','$5k–$250k+','Trading and markets infrastructure, AI-agent payments, Move tooling.','c'],
-['Starknet','Seed Grants; Growth Grants; Propulsion Program (gas rebates)','About $25k seed, up to about $1M growth','Cairo apps, gaming, DeFi.','u'],
-['zkSync / ZK Nation','ZK Nation token-program proposals; Elastic Network grants','Varies','Governed by the DAO.','u'],
-['Scroll, Linea, Mantle, Blast, Taiko, Celo, Gnosis','Foundation and ecosystem funds (Mantle EcoFund, Celo Public Goods, Gnosis Builders)','$5k–$150k','Mostly RFP or milestone grants for apps that bring users.','u'],
-['BNB Chain','Builder Grants; MVB Accelerator (with YZi Labs); Kickstart; gas rebates','Grants up to about $200k','Consumer apps, AI, DeFi, meme-ecosystem tooling. MVB adds an incubation and investment path.','u'],
-['NEAR','NEAR Foundation grants via ecosystem funding nodes and DevHub; NEAR AI','$10k–$100k','Chain abstraction, AI agents. Funding is decentralised to community nodes.','u'],
-['Polkadot','Web3 Foundation Grants; Fast Grants; OpenGov Treasury','W3F Level 1 under $10k, Level 2 under $30k, Level 3 over $100k','One of the longest-running open, milestone-based programs. The Treasury pays larger asks through on-chain referenda.','u'],
-['Cardano','Project Catalyst; Intersect; IOG and Cardano Foundation programs','$10k–$300k per proposal','Numbered community-voted funds (Fund 14+ by 2026). ADA holders vote on proposals.','u'],
-['Stellar','Stellar Community Fund (SCF); Soroban grants; Stellar Enterprise Fund','SCF Build Award up to about $150k in XLM','Payments, stablecoin rails, Soroban smart contracts. Rolling rounds with community review.','u'],
-['TON','TON Foundation grants; TON Accelerator; Open League','$5k–$50k+','Telegram mini-apps, payments, gaming.','u'],
-['Cosmos','Interchain Foundation grants; Cosmos Hub community pool; per-chain funds (Osmosis, dYdX, Celestia, Injective)','Varies','IBC tooling, appchains, modular infrastructure.','u'],
-['Bitcoin','Spiral (Block), OpenSats, Brink, HRF Bitcoin Development Fund, Btrust, Vinteum, Qala','$5k–$150k a year developer stipends','Open-source Bitcoin and Lightning, privacy, freedom tech. Mostly grants to individual developers.','u'],
-['Stacks, Rootstock, Lightning','Stacks Endowment grants; Rootstock grants; Lightning developer funds','Varies','Bitcoin L2s and BTCFi.','u'],
-['Chainlink','Chainlink BUILD; Chainlink Grants','Service credits and support','Not cash: projects exchange token supply for oracle services and support.','u'],
-['Filecoin / IPFS','Filecoin Foundation grants; Open Grants; FIL Retro PGF','$5k–$50k+','Decentralised storage, data preservation.','u'],
-['Algorand, Hedera, XRPL, Tezos, Flow, ICP, Monad and others','xFound Fund, HBAR Foundation, XRPL Grants and Accelerator, Tezos Foundation, DFINITY grants, Monad Mach','$10k–$250k (XRPL Accelerator up to about $200k without equity)','Real-world assets and payments (XRPL, Hedera), gaming (Flow), consumer DeFi on high-performance L1s (Monad, Hyperliquid).','u']
-];
-const retro=[
-['Optimism Retro Funding','Badgeholders or algorithms reward past impact, paid in OP','Season-based; focus on onchain builders and developer tooling','c'],
-['Gitcoin Grants','Quadratic funding: small donations are matched from a pool','No new flagship round confirmed in 2026; still hosts partner campaigns','u'],
-['Avalanche Retro9000','Retroactive grants, measured on-chain by AVAX burned','Monthly C-Chain rounds in 2026','c'],
-['Protocol Guild','Pooled vesting funds for Ethereum core contributors','For individual core developers, not startups','u'],
-['Octant (Golem Foundation)','Staking yield distributed to public goods each epoch','Recurring epochs','u'],
-['Giveth, clr.fund, Drips, Hypercerts, Karma GAP','Donation, streaming and impact-certificate tools','Useful for showing impact when you apply elsewhere','u']
-];
-const accel=[
-['Alliance DAO','Reported $350k–$500k on a SAFE (sources differ)','About 12 weeks, cohort-based, NYC-heavy, large founder network','c'],
-['YZi Labs EASY Residency (formerly Binance Labs)','Up to $500k per company; $1M CertiK audit-grant pool','Year-round since Jan 2026. Demo Days in Dubai (Apr), Aug and Dec. Season 4: 24 companies. Season 5 reportedly 24 teams, under 4% admitted, Bangkok Demo Day. Web3, AI and biotech.','c'],
-['a16z crypto CSX','Historically $500k for about 7%','No application or cohort visible after CSX 04 (Mar 2025)','p'],
-['Outlier Ventures Base Camp','Historically $100k–$200k for 5–10%','Page marked historical; firm has shifted to Fund II','p'],
-['Colosseum Accelerator (Solana)','About $250k pre-seed','Entry through Colosseum hackathons','c'],
-['Base Batches (Coinbase / Base)','Reportedly $100k on a SAFE','8 weeks virtual, NYC Demo Day, twice a year','u'],
-['Avalanche Codebase','Grants plus investor access','Cohort incubator','u'],
-['Y Combinator','$500k standard deal','Not crypto-specific but accepts crypto, stablecoin and fintech startups','c'],
-['CV Labs (Crypto Valley, Zug)','Incubation plus CV VC investment','Swiss and European base; partners with Hub71 in Abu Dhabi','c'],
-['Hub71+ Digital Assets (Abu Dhabi)','Incentive package (housing, office, insurance) plus investor access','Pre-seed to Series A, with Elixir Capital, 3-month track; at least one founder must relocate','c'],
-['Cyberport Incubation (Hong Kong)','Incubation support plus the Web3 pilot subsidy','Must be registered and operating in Hong Kong','c'],
-['Exchange-linked funds: Animoca / Mocaverse, OKX Ventures, Mantle EcoFund, KuCoin Labs, Gate Labs, HashKey, Crypto.com Capital','Investment or incubation','Often bundled with listing and marketing support','u'],
-['Techstars, Plug and Play, Startupbootcamp, Founder Institute','Standard generalist terms (Techstars about $120k)','Blockchain verticals inside broader programs','u'],
-['Regional: Superteam (India, Vietnam, LatAm, Africa), Adaverse, Celo Camp, Devfolio / ETHIndia, Ventures Platform','Micro-grants to seed','Good routes for emerging-market founders','u'],
-['Tachyon (ConsenSys Mesh)','Historical','Wound down','p']
-];
-const hack=[
-['ETHGlobal (online and city events)','$250k–$1M+ pools per event','Sponsor bounties; winners often get follow-on grants'],
-['Colosseum (Solana)','$1M+ pools','Feeds directly into the Colosseum Accelerator'],
-['ETHDenver, ETHIndia, ETHPrague, ETHBerlin, ETHLisbon, EthCC','$50k–$500k','Community-run'],
-['DoraHacks','Varies','Hackathons, quadratic grants and BUIDL grants across BNB, Aptos, Sui, Stacks and more'],
-['Devpost, Devfolio, Encode Club, Chainlink Hackathons, Polkadot Blockchain Academy','Varies','Encode Club also runs accelerators and educational grants'],
-['Gitcoin, TON, Sui Overflow, Aptos Ctrl+Move, Stellar Build Better','$100k–$1M','Prizes usually paid in the ecosystem token']
-];
-const regions=[
-['United Kingdom',['Innovate UK competitions are tech-neutral and can fund DLT. Smart grants were paused in 2025 and replaced by thematic competitions (check the IFS portal). Digital Catapult runs DLT and Web3 programs.','FCA Regulatory Sandbox and the Digital Securities Sandbox (with the Bank of England): regulatory support, not cash. The FCA crypto regime (2026) shapes go-to-market.','Digital Gilt (DIGIT) pilot: procurement and partnership openings.','SEIS/EIS investor reliefs and R&D tax credits can apply where the trade qualifies; pure crypto-asset trading usually does not.','Global Talent visa for founders and engineers.']],
-['European Union',['EIC Accelerator: up to €2.5M grant plus up to €10M equity, tech-neutral; DLT deep tech is eligible.','Horizon Europe and Digital Europe: collaborative R&D calls including blockchain and EBSI.','NGI via NLnet: €5k–€50k for open-source internet tech including decentralised protocols. Check whether calls continue in 2026.','MiCA licensing gives an EU-wide passport, not funding.','National: Germany (EXIST, Prototype Fund), France (Bpifrance, i-Nov), Portugal (Startup Visa, Unicorn Factory Lisboa), Spain (ENISA loans), Lithuania and Estonia (sandboxes).']],
-['Switzerland and Liechtenstein',['Innosuisse innovation projects and coaching, tech-neutral.','Crypto Valley Association and CV Labs in Zug for incubation and networking.','Liechtenstein Blockchain Act (TVTG): a legal framework, not grants.']],
-['Middle East',['Abu Dhabi: Hub71+ Digital Assets; ADGM RegLab and fintech sandbox. A roughly $2B Web3 investment initiative has been reported (verify the figure).','Dubai: VARA licensing (71 authorisations by 1 May 2026), DMCC Crypto Centre, Dubai Future Foundation. Cequire allocated $100M to early-stage blockchain.','Saudi Arabia: SAMA sandbox, Fintech Saudi; crypto trading restricted, enterprise blockchain and tokenisation favoured.','Bahrain: CBB regulatory sandbox, Bahrain FinTech Bay.']],
-['Asia-Pacific',['Hong Kong: Cyberport Blockchain and Digital Asset Pilot Subsidy, up to HK$500k per project, Phase 2 open, commercial pilots favoured; HK$50M Web3 budget; HKMA Project Ensemble; SFC licensing; Stablecoin Ordinance (2025).','Singapore: MAS FSTI 3.0 co-funding (confirm current tranche), Project Guardian tokenisation pilots, Startup SG schemes.','Japan: Web3 in national strategy; JETRO, METI and Tokyo startup programs.','South Korea: Busan blockchain regulation-free zone; KISA pilots; K-Startup Grand Challenge for foreign founders.','India: no crypto-specific grants and heavy crypto tax; Startup India Seed Fund (tech-neutral); IFSCA GIFT City sandbox.','Australia: R&D Tax Incentive; ASIC sandbox; RBA Project Acacia.','Southeast Asia: central-bank sandboxes plus regional L1 programs (Superteam Vietnam, Sui, TON).']],
-['Americas',['United States: no federal crypto grants. NSF SBIR/STTR (up to about $2M across phases, no equity) and DoD, DARPA and DHS SBIRs have funded blockchain for supply chain, identity and security. GENIUS Act stablecoin framework (2025); Wyoming SPDI charters.','Canada: NRC IRAP grants; SR&ED tax credits.','Latin America: Brazil (Drex pilot, Vinteum Bitcoin grants), El Salvador (CNAD), Argentina and Mexico through Superteam, Polygon, Celo and Stellar programs.']],
-['Africa',['Celo, Stellar, Cardano (Adaverse), YZi Labs and Solana Superteam run Africa-focused programs.','Btrust and Qala for Bitcoin developer training; Ventures Platform and CcHub.','Sandboxes in Nigeria (SEC), Kenya, Mauritius and South Africa (IFWG).']],
-['Multilateral agencies',['UNICEF Venture Fund: up to about $100k without equity for open-source and frontier-tech startups in emerging markets, including crypto-denominated investment.','World Bank / IFC, UNDP, BIS Innovation Hub: partnership pilots, not open grants.']]
-];
-const src=[
-['ethereum.org: Founders / Apply for support','https://ethereum.org/en/founders/'],
-['ethereum.org: Grants','https://ethereum.org/grants'],
-['EF Blog: Ecosystem Support Program','https://blog.ethereum.org/category/ecosystem-support-program'],
-['EF Blog: ESP next chapter (Aug 2025)','https://blog.ethereum.org/2025/08/29/esp-next-chapter'],
-['EF Blog: New ESP grants (Nov 2025)','https://blog.ethereum.org/2025/11/03/new-esp-grants'],
-['The Block: EF pauses open grants','https://www.theblock.co/amp/post/368804/ethereum-foundation-pauses-grants-programs-as-it-looks-to-cut-burn-rate'],
-['KuCoin News: EF Q1 2026 $9.85M funding','https://www.kucoin.com/news/flash/ethereum-foundation-announces-9-85m-q1-2026-ecosystem-funding'],
-['Cryptonews: EF Wishlist and RFPs','https://cryptonews.com/news/ethereum-foundation-launches-new-grants-program-with-wishlist-and-rfp-tracks/'],
-['BeInCrypto: 10 chain foundation programs (2026)','https://beincrypto.com/web3-ecosystem-development-programs-2026/'],
-['Tatum: Crypto grants guide','https://tatum.io/blog/crypto-grants'],
-['Avalanche: Retro9000 overview','https://www.avax.network/about/blog/retro9000-everything-you-need-to-know'],
-['Avalanche: Retro9000 fourth cohort','https://avax.network/about/blog/the-avalanche-foundation-announces-fourth-cohort-for-retro9000-l1-and'],
-['Avalanche: Retro9000 C-Chain Round 4','https://www.avax.network/about/blog/retro9000-c-chain-round-4'],
-['Optimism governance: Grants','https://gov.optimism.io/c/grants/87'],
-['Optimism governance: Retro Funding','https://gov.optimism.io/c/grants/retrofunding/46'],
-['Gitcoin: Funding campaigns','https://explore.gitcoin.co/campaigns'],
-['Arbitrum forum: D.A.O. Grant Program Season 3','https://forum.arbitrum.foundation/t/arbitrum-d-a-o-grant-program-season-3-official-thread/28753/35'],
-['a16z crypto: CSX','https://a16zcrypto.com/csx/'],
-['Peony: Blockchain accelerators 2026','https://peony.ink/blog/blockchain-crypto-accelerators'],
-['Papermark: Crypto startup accelerators 2026','https://www.papermark.com/blog/crypto-startup-accelerators'],
-['Startupik: Crypto accelerator equity and token cost','https://startupik.com/crypto-accelerator-equity-token-cost/'],
-['YZi Labs: EASY Residency goes year-round','https://www.yzilabs.com/blog/yzi-labs-easy-residency-expands-to-a-year-round-program-with-season-3-demo-day-at-token2049-dubai-april-2026'],
-['YZi Labs: Season 3 cohort','https://www.yzilabs.com/blog/meet-the-easy-residency-season-3-cohort'],
-['Invezz: CertiK and YZi Labs $1M security fund','https://invezz.com/news/2026/01/06/certik-and-yzi-labs-join-forces-with-1m-security-fund-for-early-stage-founders/'],
-['Cyberport: Web3 pilot scheme','https://www.cyberport.hk/en/entrepreneurship/web3_pilot_scheme/'],
-['SCMP: Cyberport HK$500,000 scheme','https://www.scmp.com/presented/business/topics/cyberports-digital-asset-grants/article/3376393/cyberport-launches-hk500000-project-digital-asset-scheme-pilots-reach-commercial-use'],
-['Cryptonews: Hong Kong HK$50M Web3 budget','https://cryptonews.com/news/hong-kongs-web3-sector-gets-hk50-million-boost-annual-budget-heres-latest/'],
-['Chambers: Blockchain and Crypto-Assets 2026, UAE','https://practiceguides.chambers.com/practice-guides/blockchain-crypto-assets-2026/uae/trends-and-developments'],
-['Chambers: Blockchain and Crypto-Assets 2026, Hong Kong','https://practiceguides.chambers.com/practice-guides/blockchain-crypto-assets-2026/hong-kong-sar-china/trends-and-developments'],
-['Startup Researcher: Hub71+ Digital Assets','https://www.startupresearcher.com/opportunity-radar/hub71-digital-assets-program'],
-['CV VC: Hub71 Digital Assets cohort','https://cvvc.com/blogs/cv-vcs-elixir-capital-welcomes-global-web3-builders-to-the-hub71-digital-assets-program'],
-['Cryptonews: Abu Dhabi $2B Web3 program','https://cryptonews.com/news/abu-dhabi-goes-all-in-on-crypto-with-2-billion-investment-program-for-web3-and-blockchain-startups/'],
-['Dealroom: Cequire allocates $100M to blockchain startups','https://dealroom.co/news/171950-dubais-cequire-allocates-100m-to-early-stage-blockchain-startups/'],
-['The Block: MAS fintech and web3 funding','https://www.theblock.co/amp/post/243554/singapore-mas-fintech-web3-funding']
-];
+const render=D=>{
+ fill('t-chains',D.chains.map(r=>tr(r,[r.programs,r.size,r.focus,r.next],r.status)).join(''));
+ fill('t-retro',D.retro.map(r=>tr(r,[r.how,r.notes],r.status)).join(''));
+ fill('t-accel',D.accel.map(r=>tr(r,[r.terms,r.format,r.next],r.status)).join(''));
+ fill('t-hack',D.hack.map(r=>tr(r,[r.prizes,r.notes])).join(''));
+ document.getElementById('regions').innerHTML=D.regions.map(g=>`<div class="reg"><h3>${esc(g.name)}</h3><ul>${g.items.map(i=>`<li>${esc(i)}</li>`).join('')}</ul>${g.links.length?`<p class="links">${g.links.filter(([,u])=>safeUrl(u)).map(([t,u])=>`<a class="go" href="${esc(u)}">${esc(t)}</a>`).join(' ')}</p>`:''}</div>`).join('');
+ document.getElementById('src').innerHTML=D.sources.filter(([,u])=>safeUrl(u)).map(([t,u])=>`<li><a href="${esc(u)}">${esc(t)}</a></li>`).join('');
 
-const rows=(id,data,hasStatus)=>{document.querySelector(`#${id} tbody`).innerHTML=data.map(r=>{const st=hasStatus?r[r.length-1]:'';const cells=hasStatus?r.slice(0,-1):r;return `<tr data-s="${st}">${cells.map(c=>`<td>${esc(c)}</td>`).join('')}${hasStatus?`<td>${pill(st)}</td>`:''}</tr>`}).join('')};
-rows('t-chains',chains,true);rows('t-retro',retro,true);rows('t-accel',accel,true);rows('t-hack',hack,false);
-document.getElementById('regions').innerHTML=regions.map(([h,items])=>`<div class="reg"><h3>${esc(h)}</h3><ul>${items.map(i=>`<li>${esc(i)}</li>`).join('')}</ul></div>`).join('');
-document.getElementById('src').innerHTML=src.map(([t,u])=>`<li><a href="${esc(u)}">${esc(t)}</a></li>`).join('');
+ const t0=today(),ms=864e5;
+ const soon=D.deadlines.map(x=>({...x,d:parseDay(x.date)})).map(x=>({...x,days:Math.round((x.d-t0)/ms)})).filter(x=>x.days>=0&&x.days<=WINDOW).sort((a,b)=>a.d-b.d);
+ const rolling=[...D.chains,...D.accel].filter(r=>/rolling|any time/i.test(r.next||'')).length;
+ const box=document.getElementById('soon-list');
+ box.innerHTML=soon.length?soon.map(x=>`<li><div class="when"><strong>${x.days===0?'Today':x.days+' days'}</strong><span>${esc(fmt(x.d))}</span></div><div><b>${esc(x.title)}</b>${x.confirmed?'':' <span class="st u">Reported</span>'}<p>${esc(x.note)}</p>${safeUrl(x.url)?`<a class="go" href="${esc(x.url)}">Apply / details</a>`:''}</div></li>`).join(''):`<li class="none">No confirmed deadlines in the next ${WINDOW} days.</li>`;
+ document.getElementById('soon-roll').textContent=`${rolling} programs in this guide accept applications on a rolling basis.`;
+ document.getElementById('updated').textContent=fmt(parseDay(D.updated));
+ apply();
+};
 
 const q=document.getElementById('q');const btns=[...document.querySelectorAll('.chips button')];let f='all';
 const apply=()=>{const term=q.value.trim().toLowerCase();
- document.querySelectorAll('table tbody').forEach(tb=>{let n=0;tb.querySelectorAll('tr').forEach(tr=>{const okS=f==='all'||(tr.dataset.s||'').split('/').includes(f)||(!tr.dataset.s&&f==='all');const okT=!term||tr.textContent.toLowerCase().includes(term);const show=okS&&okT;tr.hidden=!show;if(show)n++});const sec=tb.closest('section');const e=sec.querySelector('.empty');if(e)e.style.display=n?'none':'block'});
+ document.querySelectorAll('table tbody').forEach(tb=>{let n=0;tb.querySelectorAll('tr').forEach(r=>{const okS=f==='all'||(r.dataset.s||'').split('/').includes(f);const okT=!term||r.textContent.toLowerCase().includes(term);const show=okS&&okT;r.hidden=!show;if(show)n++});const e=tb.closest('section').querySelector('.empty');if(e)e.style.display=n?'none':'block'});
  document.querySelectorAll('#regions li').forEach(li=>{li.hidden=!!term&&!li.textContent.toLowerCase().includes(term)});
  try{localStorage.setItem('cg-filter',JSON.stringify({q:q.value,f}))}catch(e){}};
 q.addEventListener('input',apply);
 btns.forEach(b=>b.addEventListener('click',()=>{f=b.dataset.f;btns.forEach(x=>x.setAttribute('aria-pressed',x===b));apply()}));
 try{const s=JSON.parse(localStorage.getItem('cg-filter')||'null');if(s){q.value=s.q||'';f=s.f||'all';btns.forEach(x=>x.setAttribute('aria-pressed',x.dataset.f===f))}}catch(e){}
-apply();
+
+fetch('data.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(render).catch(()=>{document.querySelectorAll('.loading').forEach(e=>{e.textContent='Could not load the program data. Refresh the page to try again.'})});
 }
 </script>
 </body>
