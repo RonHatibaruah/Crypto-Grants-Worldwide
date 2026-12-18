@@ -2,7 +2,7 @@
 
 A searchable guide to crypto and blockchain startup funding worldwide (December 2026): ecosystem grants from layer-1 and layer-2 foundations, retroactive public-goods funding, accelerators, hackathons and government programs by region.
 
-**View it:** https://ronhatibaruah.github.io/Crypto-Grants-Worldwide/
+**View it:** https://labs.flugelsoft.com/Crypto-Grants-Worldwide/
 
 Authors: [Kalyanjit Hatibaruah](https://linkedin.com/in/kalyanjit) / [Ron Hatibaruah](https://linkedin.com/in/ronhatibaruah)
 
