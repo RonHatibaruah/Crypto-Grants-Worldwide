@@ -18,3 +18,11 @@ All programs, deadlines and sources live in [`data.json`](data.json). The page r
 - `chains`, `retro`, `accel`, `hack`: one object per program, with `apply` (an https link) and `next` (next round or intake). Use `"rolling"` in `next` for programs that accept applications any time.
 - `status`: `c` confirmed, `u` unclear, `p` paused (combine with `/`, e.g. `p/c`).
 - `updated`: the date the data was last checked.
+- `faq`: question and answer pairs shown on the page and in the FAQ structured data.
+
+After editing `data.json`, run `python3 tools/build.py`. It writes every program into `index.html` as plain HTML (so search engines and AI crawlers can read it without JavaScript) and refreshes the structured data and `sitemap.xml`. `python3 tools/make_assets.py` redraws the PNG icons and the social preview image (needs Pillow).
+
+## SEO and AI-search files
+
+- `index.html`: title, meta description, canonical URL, Open Graph and Twitter cards, and JSON-LD (Article, Dataset, ItemList, FAQPage, BreadcrumbList).
+- `sitemap.xml`, `llms.txt`, `site.webmanifest`, `favicon.svg`, `og-image.png`.

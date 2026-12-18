@@ -1,0 +1,18 @@
+# Crypto Grants Worldwide
+
+> A directory of crypto and blockchain startup funding worldwide, last checked 18 December 2026, by Flugelsoft Labs (authors: Kalyanjit Hatibaruah, Ron Hatibaruah). It covers layer-1 and layer-2 ecosystem grants, retroactive public-goods funding, accelerators, hackathons and government programs by region, with typical amounts, next rounds, status (confirmed, unclear or paused) and official links.
+
+Key facts:
+- The Ethereum Foundation paused open grants in August 2025; since November 2025 its ESP funds only Wishlist items and RFPs (about $9.86M allocated in Q1 2026).
+- Active accelerators in 2026 include Alliance DAO, YZi Labs EASY Residency (up to $500k, rolling entry) and Colosseum (Solana, about $250k). a16z crypto CSX and Outlier Ventures Base Camp appear discontinued.
+- Government money specific to crypto is rare: Hong Kong Cyberport (up to HK$500k per project) and Abu Dhabi Hub71+ Digital Assets. The EU EIC Accelerator (up to €2.5M grant) is tech-neutral; 2027 full-proposal cut-offs are reported for 20 Jan, 17 Mar, 1 Sep and 4 Nov.
+- Figures come from public sources and are not all independently verified. This is general information, not financial or legal advice.
+
+## Pages
+- [Crypto Grants Worldwide](https://labs.flugelsoft.com/Crypto-Grants-Worldwide/): the full guide, with search and status filters
+
+## Data
+- [data.json](https://labs.flugelsoft.com/Crypto-Grants-Worldwide/data.json): every program, deadline, FAQ and source as JSON
+
+## Publisher
+- [Flugelsoft Labs](https://labs.flugelsoft.com/)
