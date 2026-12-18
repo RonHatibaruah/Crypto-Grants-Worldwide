@@ -89,6 +89,12 @@ open(os.path.join(ROOT, "sitemap.xml"), "w").write(f'''<?xml version="1.0" encod
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
+  <url>
+    <loc>{URL}flugelsoft-labs/</loc>
+    <lastmod>{D["updated"]}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>
 ''')
 print(f"built: {len(programs)} programs, {len(soon)} deadlines, {len(D['faq'])} FAQs")

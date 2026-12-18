@@ -11,6 +11,8 @@ Key facts:
 ## Pages
 - [Crypto Grants Worldwide](https://labs.flugelsoft.com/Crypto-Grants-Worldwide/): the full guide, with search and status filters
 
+- [Work with Flugelsoft Labs](https://labs.flugelsoft.com/Crypto-Grants-Worldwide/flugelsoft-labs/): Flugelsoft Labs helps crypto and blockchain startups form their team, build the full tech stack, and get ongoing guidance, monitoring and advice from a network of ecosystem mentors and experts. Contact form; WhatsApp +91-9864011106.
+
 ## Data
 - [data.json](https://labs.flugelsoft.com/Crypto-Grants-Worldwide/data.json): every program, deadline, FAQ and source as JSON
 

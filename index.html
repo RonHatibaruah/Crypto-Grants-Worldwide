@@ -103,7 +103,14 @@ footer{font-size:13px;color:var(--slate)}
 .brandrow{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between}
 .brand,.by{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;min-height:44px}
 .brand span{font-size:18px}
-.by{font-size:14px;font-weight:600;color:var(--slate);gap:6px}
+nav.top{display:flex;flex-wrap:wrap;gap:4px}
+nav.top a{padding:10px 12px;border-radius:999px;text-decoration:none;font-size:14px;font-weight:700;min-height:44px;display:inline-flex;align-items:center}
+nav.top a:hover{background:var(--soft)}
+nav.top a[aria-current=page]{background:var(--ink);color:var(--bg)}
+.cta{background:#101418;color:#eef1f4}
+.cta .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between}
+.cta p{color:#b8c2cd;margin:0}
+.cta a.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--y);color:var(--yink);font-weight:800;text-decoration:none}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 details.qa{border-top:1px solid var(--line);padding:14px 0}
 details.qa summary{font-weight:700;font-size:17px;cursor:pointer;min-height:32px}
@@ -129,7 +136,11 @@ ol.dl p{margin:6px 0 0;font-size:14px;color:var(--slate)}
 <div class="band brandbar">
  <div class="wrap brandrow">
   <a class="brand" href="./" aria-label="Crypto Grants Worldwide, home"><svg viewBox="0 0 64 64" width="36" height="36" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#101418"/><circle cx="32" cy="32" r="19" fill="#ffd84a"/><g fill="none" stroke="#101418" stroke-width="3" stroke-linecap="round"><ellipse cx="32" cy="32" rx="8" ry="19"/><path d="M13 32h38M17 22.5h30M17 41.5h30"/></g></svg><span>Crypto Grants Worldwide</span></a>
-  <a class="by" href="https://labs.flugelsoft.com/">by <svg viewBox="0 0 64 64" width="22" height="22" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#14248f"/><path d="M17 14h24v8H26v7h13v8H26v13h-9z" fill="#fff"/><path d="M35 44l6 6 13-16" fill="none" stroke="#ff5a4e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg> Flugelsoft Labs</a>
+  <nav class="top" aria-label="Main">
+   <a href="./" aria-current="page">Grants guide</a>
+   <a href="flugelsoft-labs/">About Flugelsoft Labs</a>
+   <a href="flugelsoft-labs/#contact">Contact us</a>
+  </nav>
  </div>
 </div>
 
@@ -274,6 +285,16 @@ ol.dl p{margin:6px 0 0;font-size:14px;color:var(--slate)}
  </div>
 </section>
 
+<section class="band cta" aria-label="Work with Flugelsoft Labs">
+ <div class="wrap">
+  <div>
+   <h2>Want help winning a grant or building your product?</h2>
+   <p>Flugelsoft Labs helps founders form the team, build the whole tech stack, and get ongoing advice from a network of ecosystem mentors and experts.</p>
+  </div>
+  <a class="btn" href="flugelsoft-labs/#contact">Talk to Flugelsoft Labs</a>
+ </div>
+</section>
+
 <section id="faq" class="band alt">
  <div class="wrap">
   <h2>Common questions about crypto grants</h2>
@@ -290,6 +311,7 @@ ol.dl p{margin:6px 0 0;font-size:14px;color:var(--slate)}
    <p><b>Disclaimer:</b> This guide is for general information only and is not financial, investment, legal or tax advice. Program details, amounts, eligibility and deadlines change often. Many figures come from third-party sources and could not all be independently verified. Amounts paid in tokens change with market prices. Always confirm the current terms with the program itself, and take professional advice before you apply, invest or relocate. The authors and Flugelsoft Labs accept no liability for decisions made using this guide. Mentioning a program does not mean it is endorsed.</p>
    <p>Authors: <a href="https://www.linkedin.com/in/kalyanjit" rel="author noopener" target="_blank">Kalyanjit Hatibaruah</a> / <a href="https://www.linkedin.com/in/ronhatibaruah" rel="author noopener" target="_blank">Ron Hatibaruah</a> (LinkedIn)</p>
    <p>Connect on WhatsApp: <a href="https://wa.me/919864011106" rel="noopener" target="_blank">+91-9864011106</a></p>
+   <p><a href="flugelsoft-labs/">About Flugelsoft Labs</a> · <a href="flugelsoft-labs/#contact">Contact us</a></p>
    <p>Copyright © 2026 Flugelsoft Labs. All rights reserved.</p>
   </footer>
  </div>
